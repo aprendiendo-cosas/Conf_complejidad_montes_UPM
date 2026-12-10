@@ -1,0 +1,55 @@
+/* Tramo de scrollytelling dentro de un HTML convertido desde markdown.
+   Solo afecta a la sección .scrolly que crea scrolly.js; el resto de la página conserva el estilo del conversor. */
+html { overflow-x: clip; }
+
+.scrolly {
+  /* sale de la columna de lectura y ocupa todo el ancho de la ventana */
+  width: 100vw; margin: 3em 0 3em calc(50% - 50vw);
+  display: grid; grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  border-top: 1px solid #d8cab2; border-bottom: 1px solid #d8cab2;
+}
+.scrolly-escenario {
+  position: sticky; top: 0; align-self: start; height: 100vh;
+  background: #1c1812; display: flex; flex-direction: column; justify-content: center; gap: 12px;
+}
+.scrolly-marco { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.scrolly-marco iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
+.scrolly-pie { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0 20px; color: #cdbfa6; font: 14px/1.4 system-ui, sans-serif; }
+.scrolly-pie b { color: #f2b84b; }
+
+/* El texto y el velo comparten la columna derecha; el velo va encima y no recibe clics */
+.scrolly-texto, .scrolly-velo { grid-column: 2; grid-row: 1; }
+.scrolly-texto {
+  max-width: 40em;
+  /* el primer bloque empieza en el borde superior de la ventana y el último llega a su centro */
+  padding: calc(var(--banda-sup, 0px) + 1.5em) clamp(20px, 3vw, 48px) calc(var(--banda-inf, 0px) + var(--ventana, 50vh) / 2);
+}
+.scrolly-velo {
+  --oscuro: #1c1812; --fundido: 22px;
+  position: sticky; top: 0; align-self: start; height: 100vh; z-index: 2; pointer-events: none;
+  margin-left: -1px; /* tapa la costura de medio píxel con el escenario */
+  background: linear-gradient(to bottom,
+    var(--oscuro) 0,
+    var(--oscuro) var(--banda-sup, 0px),
+    transparent calc(var(--banda-sup, 0px) + var(--fundido)),
+    transparent calc(100% - var(--banda-inf, 0px) - var(--fundido)),
+    var(--oscuro) calc(100% - var(--banda-inf, 0px)),
+    var(--oscuro) 100%);
+}
+.scrolly-texto > :first-child { margin-top: 0; }
+.scrolly-texto [data-paso] { position: relative; transition: color .3s; }
+.scrolly-texto [data-paso]::before {
+  content: ""; position: absolute; left: -14px; top: .25em; bottom: .25em; width: 3px; border-radius: 2px;
+  background: transparent; transition: background .3s;
+}
+.scrolly-texto [data-paso].activo::before { background: #9a5523; }
+.scrolly-texto li[data-paso]::before { left: -32px; }
+
+@media (max-width: 899px) {
+  .scrolly { grid-template-columns: minmax(0, 1fr); }
+  .scrolly-escenario { height: auto; z-index: 3; padding-bottom: 8px; box-shadow: 0 6px 16px #0006; }
+  .scrolly-pie { padding: 0 12px; font-size: 13px; }
+  .scrolly-texto, .scrolly-velo { grid-column: 1; grid-row: auto; }
+  .scrolly-velo { display: none; }
+  .scrolly-texto { padding: 1.5em 16px 40vh 24px; }
+}

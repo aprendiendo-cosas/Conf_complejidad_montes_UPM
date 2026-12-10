@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retos de restaurar la naturaleza en un mundo complejo</title>
+<meta name="description" content="Conferencia de Curro Bonet García en la ETSI de Montes, Forestal y del Medio Natural (UPM), 19 de noviembre de 2026.">
+<style>
+  /* Portada de la presentación (escena 0.0) con tres accesos.
+     La imagen y el faldón se toman de presentacion/presentacion_sola/imagenes/. */
+  html, body { margin: 0; min-height: 100%; background: #1c1812; }
+  body { font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+         display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+  .portada { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; container-type: inline-size; }
+  .portada svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  svg text { font-family: inherit; }
+  svg a text { fill: #3f3324; }
+  svg a:hover text, svg a:focus text { fill: #9a5523; text-decoration: underline; }
+
+  /* botones: dentro de la portada, entre el bloque de texto y el faldón */
+  .acciones { position: absolute; left: 0; right: 0; top: 58%; display: flex; flex-direction: column; align-items: center; gap: 1.6cqw; }
+  .principales { display: flex; gap: 1.6cqw; }
+  .boton { display: inline-block; text-decoration: none; font-weight: 700; font-size: max(1.6cqw, 14px); line-height: 1.2;
+           padding: 1.1cqw 2.2cqw; border-radius: 999px; border: 2px solid #2e2416; transition: background .2s, color .2s; }
+  .boton.lleno { background: #2e2416; color: #fbf8f2; }
+  .boton.lleno:hover, .boton.lleno:focus-visible { background: #9a5523; border-color: #9a5523; }
+  .boton.hueco { background: #fbf8f2cc; color: #2e2416; }
+  .boton.hueco:hover, .boton.hueco:focus-visible { background: #2e2416; color: #fbf8f2; }
+  .discreto { font-size: max(1.2cqw, 13px); color: #3f3324; font-weight: 600; text-underline-offset: 3px; }
+  .discreto:hover, .discreto:focus-visible { color: #9a5523; }
+  a:focus-visible { outline: 3px solid #9a5523; outline-offset: 3px; }
+
+  /* pantallas estrechas: los botones salen de la portada y van debajo */
+  @media (max-width: 700px) {
+    body { justify-content: flex-start; }
+    .portada { aspect-ratio: auto; width: 100vw; }
+    .portada svg { position: static; height: auto; aspect-ratio: 16 / 9; }
+    .acciones { position: static; padding: 24px 16px 32px; gap: 14px; width: 100%; box-sizing: border-box; }
+    .principales { flex-direction: column; gap: 12px; width: 100%; }
+    .boton { text-align: center; padding: 14px 18px; font-size: 16px; }
+    .boton.lleno { background: #9a5523; border-color: #9a5523; }
+    .boton.lleno:hover, .boton.lleno:focus-visible { background: #b8692e; border-color: #b8692e; }
+    .boton.hueco { background: #fbf8f2; }
+    .discreto { color: #cdbfa6; font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<div class="portada">
+  <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img"
+       aria-label="Retos de restaurar la naturaleza en un mundo complejo. Curro Bonet García (fjbonet@uco.es), Área de Ecología, Universidad de Córdoba. Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural, Universidad Politécnica de Madrid.">
+    <image href="presentacion/presentacion_sola/imagenes/fondo_1_bosque.jpg" x="0" y="0" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="1600" height="900" fill="#f6efe2" opacity=".58"/>
+    <rect width="1600" height="900" fill="#fbf8f2" opacity=".8"/>
+    <!-- mismo bloque que la portada de la presentación, 80 px más arriba -->
+    <text x="800" y="160" text-anchor="middle" font-size="84" font-weight="800" fill="#2e2416">Retos de restaurar la naturaleza</text>
+    <text x="800" y="255" text-anchor="middle" font-size="84" font-weight="800" fill="#2e2416">en un mundo complejo</text>
+    <text x="800" y="325" text-anchor="middle" font-size="30" font-weight="700" fill="#3f3324">Curro Bonet García (<a href="mailto:fjbonet@uco.es"><tspan>fjbonet@uco.es</tspan></a>) · Área de Ecología · Universidad de Córdoba</text>
+    <line x1="335" x2="1265" y1="385" y2="385" stroke="#9a8b72" stroke-width="2"/>
+    <text x="800" y="442" text-anchor="middle" font-size="28" font-weight="700" letter-spacing=".4" fill="#3f3324">Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural</text>
+    <text x="800" y="482" text-anchor="middle" font-size="28" font-weight="700" letter-spacing=".4" fill="#3f3324">Universidad Politécnica de Madrid</text>
+    <!-- faldón de logos (1117×119) sobre franja blanca -->
+    <rect x="0" y="700.5" width="1600" height="199.5" fill="#ffffff"/>
+    <line x1="0" x2="1600" y1="700.5" y2="700.5" stroke="#d9cfbd" stroke-width="2"/>
+    <image href="presentacion/presentacion_sola/imagenes/faldon.jpeg" x="70" y="722.5" width="1460" height="155.5"/>
+  </svg>
+  <nav class="acciones" aria-label="Formas de ver la conferencia">
+    <div class="principales">
+      <a class="boton lleno" href="https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/scrollytelling/index.html">Leer con la presentación</a>
+      <a class="boton hueco" href="https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/Conf_ingenieria_regenerativa_sistemas_complejos.html">Leer solo el texto</a>
+    </div>
+    <a class="discreto" href="https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/presentacion_sola/presentacion.html">Ver solo la presentación</a>
+  </nav>
+</div>
+</main>
+</body>
+</html>

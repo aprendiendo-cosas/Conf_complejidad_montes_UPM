@@ -1,393 +1,285 @@
-# **Entender la complejidad para aprender a regenerar el planeta**
+# **Retos de restaurar la naturaleza en un mundo complejo**
 
 
-> + **_Versión_**: 2025-2026
-> + **_Nombre del evento_**: 2026, año del liderazgo regenerativo en la UPM
+> + **_Versión_**: 2026-2027
+> + **_Nombre del evento_**: 2026, año del liderazgo regenerativo en la UPM. 19 de noviembre. Escuela técnica superior de Ingeniería de Montes, Forestal y del Medio Natural
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **Duración**: 45'
 
-![portada](https://github.com/aprendiendo-cosas/Conf_ingenieria_regenerativa_UPM/raw/2025-2026/imagenes/portada.png)
+![portada](https://github.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/raw/2026_2027/imagenes/portada.jpg)
 
-## Resumen
+[TOC]
 
-Esta charla describe la ingeniería regenerativa como respuesta imperativa a los desafíos sistémicos planteados por el sobrepaso de los límites planetarios. Frente a la crisis de efectividad de los modelos tradicionales—fundados en la apropiación exponencial de recursos naturales—se propone un cambio de paradigma hacia una ingeniería que entienda el mundo como un sistema complejo irreducible, interdependiente y autoorganizado. Mediante el análisis de las propiedades emergentes de los sistemas complejos y los aprendizajes de pensadores como Donella Meadows, se argumenta que la gestión efectiva de la biosfera y de nuestras sociedades requiere no solo capacidad de cálculo, sino la movilización de nuestra humanidad completa: racionalidad, intuición, compasión, visión y moralidad.
+## 0. Resumen
+**Retos de restaurar la naturaleza en un mundo complejo**
 
-La conferencia se impartió el día 18 de noviembre de 2025 en el evento denominado "liderazgo regenerativo", organizado por la Universidad Politécnica de Madrid.
+La conferencia parte de una imagen sencilla: un bosque de media montaña rodeado de pueblos. A primera vista solo vemos árboles. Sin embargo, en ese territorio también hay personas que cortan madera, pastorean, cazan o recogen setas. Es, en realidad, un bosque habitado, y gestionarlo no es solo un problema técnico.
 
-A continuación se muestra el audio de la charla acompañado de la presentación que se usó en su impartición. Dicha presentación está disponible en [este](https://github.com/aprendiendo-cosas/Conf_ingenieria_regenerativa_UPM/raw/refs/tags/2025-2026/presentacion/fjbonet_complejidad_e_ingenieria_regenerativa.pptx) enlace. 
+La hipótesis inicial es que no nos falta técnica ni ciencia, sino una mirada compleja. Para construirla necesitamos unas «gafas» nuevas. Con ellas, el bosque deja de verse como un conjunto de elementos y pasa a ser un sistema con propiedades emergentes y autoorganización. Esos sistemas se organizan en jerarquías anidadas y en subsistemas débilmente conectados, pero esas conexiones débiles son imprescindibles. Visto así, el bosque habitado es un socioecosistema, y sus problemas, como los grandes incendios, son problemas perversos: no tienen una formulación única ni una solución definitiva.
 
-<iframe width="560" height="415" src="https://www.youtube.com/embed/haEkZLb3Qz8?si=bwFiP9uJ0vGVpYoN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+La hipótesis se matiza después. Somos buenos gestores, como muestran las acequias de Sierra Nevada o la dehesa. Pero nuestros métodos tradicionales fallan ahora porque han cambiado las variables de contexto: el clima, la globalización de la economía y la dificultad de trasladar a otros lugares un conocimiento empírico y local. No nos falta una mirada compleja, sino una mirada compleja explícita, que se pueda transferir y contrastar. Para formularla recurrimos a tres autores: Donella Meadows, Dietrich Dörner y Elinor Ostrom.
 
-El texto mostrado en las siguientes secciones describe resumidamente el contenido de la charla. Se ha generado de forma semiautomática con la IA Perplexity a partir de la transcripción literal de la conferencia. 
+Estas ideas se aplican a dos retos. El primero es la repoblación forestal de la posguerra. El plan detuvo la erosión y aumentó la superficie forestal. A cambio, dejó muchos pinares densos, sin tratamientos y vulnerables, que prestan pocos servicios, además de un desapego de la población hacia su territorio. Su balance ilustra tres modos de fallo de los sistemas complejos: maximizar pocos objetivos, centralizar el control y decidir sin seguir los efectos de lo decidido. La alternativa es el gobierno policéntrico, en el que el Estado convive con quienes viven en el territorio y lo vigilan.
 
+El segundo reto es el Reglamento Europeo de Restauración. Lo planteamos como una oportunidad para no repetir los errores: perseguir muchos objetivos a un nivel medio en lugar de uno solo al máximo, repartir las actuaciones entre ayuntamientos, empresas, ganaderos, apicultores, cazadores y escolares, y aplicar una gestión adaptativa que corrija el rumbo cada año.
 
+La conferencia termina volviendo al lema de la Escuela de Montes, «Saber es hacer», con un añadido: hoy, saber es también mirar el sistema en su conjunto.
 
-## Contenido
+El texto mostrado a continuación es una transcripción transformada a lenguaje académico del audio que se grabó durante la conferencia. La presentación está disponible en [este](https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/presentacion_sola/presentacion.html) enlace. También se puede ver a continuación. Si prefieres leer el texto mientras se va pasando la presentación animada, haz click [aquí](https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/scrollytelling/index.html). 
 
 
 
-### 1. La ingeniería como disciplina transformadora
+<div style="position:relative; width:100%; aspect-ratio:16/9;">
+  <iframe
+    src="https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/presentacion_sola/presentacion.html"
+    title="Retos de restaurar la naturaleza en un mundo complejo"
+    style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
 
-[**Ver Diapositiva 1: Theodore von Kármán**]
+[Abrir la presentación a pantalla completa](https://rawcdn.githack.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/2026_2027/presentacion/presentacion_sola/presentacion.html)
 
-La conferencia comienza con una reflexión fundamental sobre la naturaleza de la ingeniería. El ingeniero aeronáutico Theodore von Kármánofrece una definición que, aunque sencilla, encierra la esencia del oficio: *"Los científicos descubren el mundo que existe; los ingenieros crean el mundo que nunca existió."* Esta máxima captura la dimensión transformadora y generativa de la ingeniería: es una disciplina llamada a alterar fundamentalmente nuestro entorno.
 
-A lo largo de milenios, la ingeniería ha permitido a la humanidad resolver problemas concretos mediante la aplicación de conocimiento científico. Desde los acueductos romanos hasta las telecomunicaciones modernas, desde la medicina regenerativa hasta la exploración espacial, la ingeniería ha estado al servicio de mejorar la salud, ampliar la comunicación, expandir nuestras capacidades y adaptar el mundo a nuestras necesidades.
 
-[**Ver Diapositiva 2: Aplicaciones de la ingeniería**]
+## 1. Un bosque habitado y una pregunta incómoda
 
-Esta herencia nos ha dotado de lo que el cantanteJoaquín Sabina cantaba irónicamente: "Tenemos los trenes, la risa, los bares; tenemos moteles, garitos, altares; tenemos Venecia, tenemos Manhattan..." Tenemos, en suma, la capacidad de crear mundos que antes no existían. La ingeniería es, por tanto, generativa por definición.
+No es habitual que un ecólogo, formado en Biología y en Ciencias Ambientales, hable de gestión forestal en la escuela pionera de los estudios de montes en España. La Escuela Especial de Ingenieros de Montes se creó en 1846 y empezó a funcionar en 1848 en Villaviciosa de Odón, antes de trasladarse a El Escorial y a Madrid; la Universidad de Córdoba, desde la que se escribe este texto, en 1972. El propósito de esta conferencia no es explicar a los especialistas cómo se gestionan los sistemas forestales. Se parece más a la actitud de quien descubre un libro útil y quiere compartirlo con sus colegas porque cree que puede ayudarles tanto como le ha ayudado a él. Ese «libro» es, en este caso, el concepto de complejidad.
 
----
+Empecemos con un bosque de media montaña rodeado de pueblos. A primera vista, solo vemos un bosque. Sin embargo, casi todos los bosques están cerca de núcleos urbanos, y en ellos hay personas que hacen cosas propias de personas: cortan madera, pastorean ganado, cazan, recogen setas, corren por el campo o buscan un retiro espiritual. Es decir, el bosque hipotético que tenemos en la cabeza es, en realidad, un **bosque habitado**.
 
-### 2. El crecimiento exponencial: gloria y tragedia
+Si preguntamos a quienes estudian ingeniería forestal si sabemos gestionar ese bosque, la respuesta esperable es un sí rotundo. Disponemos de siglos de experiencia en técnicas y métodos de gestión. Sin embargo, hay situaciones que sugieren que algo falla. Los incendios forestales, la erosión de una parte importante del territorio, la desertificación o el decaimiento forestal (la mortalidad masiva de árboles en superficies amplias) son problemas serios. Todos ellos nos hacen dudar de nuestra capacidad para gestionar el territorio de manera sostenible. A ellos se suma una pregunta más concreta: por qué no somos capaces de producir madera de forma razonable para abastecer a nuestra industria.
 
-[**Ver Diapositiva 3: Tendencias socio-económicas (1750-2010)**]
+Es legítimo, por tanto, preguntarse por qué hay tantas situaciones en las que los bosques no se gestionan de forma sostenible.
 
-Gracias a la ingeniería, la ciencia y, fundamentalmente, al acceso a la energía de los combustibles fósiles, la humanidad ha abrazado el crecimiento exponencial. Las gráficas que se muestran en la presentación documentan esta transformación sin precedentes: el producto interior bruto, la población urbana, el consumo de fertilizantes, el uso de energía primaria, la construcción de infraestructuras, el transporte, la telecomunicación—prácticamente cada métrica de la actividad humana sigue una curva exponencial ascendente desde mediados del siglo XVIII.
+## 2. La hipótesis: no falta técnica, falta mirada compleja
 
-Esta expansión exponencial no es casual. Es el resultado de una decisión civilizatoria: asumir que el crecimiento ilimitado es sinónimo de desarrollo humano y que es posible (e inevitable) extraer y transformar la biosfera a ritmos cada vez más acelerados.
+La hipótesis que defenderemos en este capítulo es que el problema no está en la falta de técnica ni de ciencia. Tenemos escuelas de ingeniería forestal de gran tradición, y la Universidad Politécnica de Madrid ha sido uno de los motores de la transformación del país. Lo que nos falta, según esta hipótesis, es una **mirada compleja**. Se trata de una formulación provisional, que matizaremos más adelante (epígrafe 6).
 
-No solo se ha expandido exponencialmente nuestro impacto material. También el número de personas notables con capacidad de generar y transmitir conocimiento ha crecido exponencialmente. La ciencia como institución, la educación universal, la capacidad intelectual concentrada en la especie humana—todo ello es fruto de esa expansión.
+Para entender a qué nos referimos necesitamos unas "gafas" nuevas, una forma distinta de mirar el territorio y el mundo. El objetivo de los epígrafes que siguen es mostrar que esa mirada de la complejidad es útil y que tiene una serie de características precisas.
 
-Hasta aquí, la ingeniería ha ganado todas sus batallas.
+## 3. Las gafas de la complejidad
 
----
+Para entender la mirada de la complejidad hay que empezar por un concepto previo: el de sistema. Estamos rodeados de sistemas y entendemos de forma intuitiva qué son. Aun así, conviene partir de una definición formal.
 
-### 3. El lado obscuro de la exponencialidad: impactos locales
+### 3.1. Qué es un sistema
 
-[**Ver Diapositiva 5: Impactos a escala local**]
+Un **sistema** es un conjunto de elementos que interactúan entre sí para satisfacer un propósito concreto. En esta definición, el término propósito no está antropomorfizado. No se refiere a una meta consciente, como la de quien quiere convertirse en triatleta o terminar una carrera. Las células del hígado tienen un propósito (metabolizar sustancias y depurar la sangre) aunque no sean conscientes de él.
 
-Sin embargo, este crecimiento exponencial ha generado externalidades negativas. A escala local, hemos tratado de resolver estos impactos con más ingeniería: reciclaje, nuevos materiales, técnicas de descontaminación, aporte de suelo, enmiendas, reforestación. Y hasta cierto punto, esta estrategia ha funcionado. Hemos demostrado capacidad para minimizar problemas concretos mediante intervenciones técnicas específicas.
+### 3.2. Tres dimensiones de diversidad y el gradiente de complejidad
 
-Pero el patrón es inquietante: *tratamos de resolver los problemas de la ingeniería generativa con más ciencia e ingeniería.* Es el clásico enfoque de "poner parches" que ignora las dinámicas sistémicas subyacentes.
+Los sistemas pueden caracterizarse según varias dimensiones. Aquí utilizaremos tres:
 
----
+- **Diversidad de elementos.** Los elementos que forman un sistema pueden ser de distintos tipos.
+- **Diversidad de conexiones.** Los elementos pueden conectarse de maneras diferentes. Por ejemplo, las neuronas del cerebro no se comunican entre sí del mismo modo que las células del corazón.
+- **Diversidad de información.** Por esas conexiones pueden circular distintos tipos de información.
 
-### 4. Los límites planetarios: el choque inevitable
+El cuerpo humano es un paradigma excelente de sistema, y podrían ponerse ejemplos parecidos en un bosque. Según cómo de alta sea la diversidad en cada una de estas tres dimensiones, tenemos distintos tipos de sistemas.
 
-[**Ver Diapositivas 6, 7, 8 y 9: Tendencias globales y marco de los Límites Planetarios**]
+Los sistemas más sencillos tienen poca diversidad en las tres dimensiones. Un vaso de agua es un buen ejemplo. Su "propósito" es seguir siendo vaso de agua, es decir, no evaporarse, y sus moléculas "luchan" por mantenerse en ese estado. Existe, por tanto, un atractor que lo mantiene como tal. Sin embargo, solo hay dos tipos de átomos (oxígeno e hidrógeno) y las interacciones son muy sencillas: unas entre los átomos de cada molécula y otras entre las moléculas. Hay poca diversidad de interacciones y de información. Es un sistema muy sencillo.
 
-A escala global, el patrón cambia cualitativamente. Nuestros impactos dejan de ser problemas locales susceptibles de remediación mediante técnicas puntuales. Se convierten en presiones sistémicas sobre los límites biofísicos del planeta.
+Una tormenta es un sistema algo más complejo. También es fundamentalmente agua, pero en distintos estados (líquido, sólido y gaseoso), acompañada de partículas en suspensión y de interacciones electromagnéticas. Un arrecife de coral es una manifestación mucho más compleja del agua: es agua con muchos más componentes y con muchos más tipos de interacciones. En el gradiente que acabamos de definir, el arrecife ocuparía la parte alta. Los sistemas más complejos de ese gradiente son los que nos interesan en este capítulo.
 
-ElPlanetary Boundaries Framework (Marco de los Límites Planetarios), desarrollado por el Stockholm Resilience Centre bajo la coordinación de Johan Rockström, identifica nueve límites críticos para mantener un "espacio operativo seguro" para la humanidad. El análisis muestra una progresión inquietante:
+### 3.3. Propiedades emergentes
 
-- **2009**: 3 límites sobrepasados
-- **2015**: 4 límites sobrepasados  
-- **2023**: 6 límites sobrepasados
+A lo largo del gradiente de complejidad aparecen las llamadas **propiedades emergentes**: propiedades que tiene el sistema pero que no tienen los elementos que lo constituyen. Un ejemplo extremo es el amor. El amor es una propiedad compleja del cerebro. Las neuronas no aman ni detestan el pepino; se limitan a intercambiar señales electroquímicas. Sin embargo, el funcionamiento conjunto de miles de millones de neuronas puede generar el amor o la aversión al helado de pistacho.
 
-Entre los más críticos destacan:
+Algunas de las propiedades emergentes de los sistemas complejos son las siguientes:
 
-- Los ciclos biogeoquímicos (especialmente el del nitrógeno y fósforo)
-- El cambio climático
-- El cambio en el uso del suelo
-- La pérdida de integridad de la biosfera
+- **Autoorganización.** Capacidad de organizarse por sí mismos, sin un control externo. La desarrollaremos en el siguiente apartado.
+- **No linealidad.** No hay una relación directa entre los estímulos que reciben y su respuesta.
+- **Impredecibilidad.** Precisamente por esa no linealidad, es muy difícil predecir su comportamiento.
+- **Adaptación al medio y resistencia al cambio.** Se resisten a cambiar de estado. Si el vaso de agua "se resiste" a dejar de serlo, un arrecife de coral dispone de muchísimos más mecanismos para seguir siendo arrecife.
+- **Resiliencia.** Capacidad de absorber perturbaciones y reorganizarse sin perder su estructura ni sus funciones, es decir, sin dejar de ser lo que son. Un vaso de agua apenas tiene esa capacidad. Un arrecife de coral la tiene en grado alto, aunque hoy los blanqueos repetidos la están poniendo a prueba.
 
-La geoingeniería propuesta para resolver estos problemas—fertilización oceánica, sombreamiento solar—permanece mayormente en la fase especulativa. La pregunta incómoda es: ¿es posible que el axioma "ingeniería para reparar ingeniería" no funcione cuando los problemas son globales?
+### 3.4. Autoorganización y jerarquías anidadas
 
----
+De estas propiedades, la autoorganización es la que más se relaciona con la restauración y con sus nuevos retos. Por eso la examinaremos con más detalle, volviendo a nuestro bosque y acercándonos a una zona concreta. Por **autoorganización** entendemos la capacidad de los sistemas de autoensamblarse generando estructuras de distinto tipo, que tienden a mantenerse en el tiempo y en el espacio y que se ensamblan de forma jerárquica. Distinguiremos tres tipos de jerarquía.
 
-### 5. La paradoja del crecimiento: bienestar desacoplado
+La primera es la **jerarquía física** o estructural. Dentro del bosque podemos delimitar poblaciones. Una **población** es un conjunto de individuos de la misma especie, con características y normas de funcionamiento propias. Podemos imaginarlas como manchas que rodean a los individuos de una misma especie en el bosque. Lo que observamos a escala de detalle ocurre también a escalas superiores. Si ampliamos el foco, el concepto de población se trasciende y aparece una entidad nueva, la **comunidad**: el conjunto de todas las poblaciones de todas las especies que viven en un territorio determinado. Ampliando más llegamos al bioma y, finalmente, al planeta. Es decir, esta jerarquía está anidada, como las muñecas rusas (matrioskas). La anidación es una característica típica de los sistemas complejos; desde la termodinámica del no equilibrio se ha propuesto que sea, en el fondo, una forma de disipar energía de manera más eficiente, aunque se trata de una hipótesis y no de un hecho establecido.
 
-[**Ver Diapositiva 10: Narrativas de desigualdad y descontento**]
+La segunda es la **jerarquía funcional**. En el mismo territorio hay organismos que desempeñan funciones parecidas. Los productores primarios, u organismos autótrofos, realizan la fotosíntesis. Los herbívoros se alimentan de ellos, y los carnívoros se alimentan de los herbívoros. Así se define la jerarquía funcional a escala local. A escala regional, esas funciones se integran y se trascienden en procesos propios del paisaje, como el reciclado de nutrientes, el ciclo hidrológico o el flujo de energía. De nuevo, la jerarquía funcional se anida en el espacio.
 
-Simultáneamente, una paradoja emerge en las naciones más desarrolladas: el crecimiento económico ha dejado de traducirse en bienestar humano generalizado. Los estudios muestran que los millennials poseen menos riqueza, enfrentan mayores tasas de desempleo, tienen menores posibilidades de acceso a vivienda y menor estabilidad económica que sus padres. En paralelo, observamos un deterioro en indicadores de salud mental, una creciente insatisfacción con instituciones públicas y una polarización política sin precedentes.
+La tercera es la **jerarquía de control**. En un sistema natural hay organismos que ejercen control sobre otros y se establecen relaciones de interdependencia. Por ejemplo, cuantos más depredadores hay, menos conejos hay: es el **control de arriba abajo**. Al mismo tiempo, las poblaciones de depredadores dependen de la cantidad de presas: sin presas no hay depredadores. Es el **control de abajo arriba**. A ellos se suman las relaciones de competencia: los herbívoros compiten entre sí por el pasto y los carnívoros por las presas. La integración de miles de relaciones de este tipo genera bucles de retroalimentación de dos tipos: compensadores, que estabilizan el tamaño de las poblaciones, y reforzadores, que amplifican los cambios. El equilibrio entre ambos determina la dinámica de las poblaciones.
 
-Hay una sensación generalizada de engaño: se nos prometió un mundo de Supersónicos (la utopía futurista de abundancia tecnológica), pero hemos obtenido un mundo de incertidumbre y estrés sistémico. No es sorprendente que proliferen narrativas apocalípticas y extremistas. Es síntoma de una civilización que siente que algo fundamental ha fallado.
+Las jerarquías de control son importantes en los sistemas naturales y determinantes en los sistemas humanos, donde estas jerarquías también se reproducen. Sin embargo, en los sistemas sociales no surgen por selección natural, sino de forma dirigida por los humanos, que construimos conscientemente el sistema complejo social. El resultado es cierto desequilibrio: no cumplimos bien estas normas naturales, y nuestros sistemas sociales están hipertrofiados hacia la jerarquía de control. Son muy jerárquicos. Un ejemplo claro es la propia situación docente: una persona habla desde un estrado y, en su día a día como profesor, tiene poder sobre quienes escuchan. Puede interpretar una mala mirada y tomar medidas. Los humanos ejercemos continuamente poderes de este tipo.
 
----
+### 3.5. Subsistemas y ley de casi descomponibilidad
 
-### 6. La crisis de la gobernanza y los límites del control
+La combinación de estas jerarquías hace que en los sistemas complejos, naturales y sociales, se formen **subsistemas**: porciones del sistema con una entidad propia identificable. En un ecosistema son subsistemas el suelo, la vegetación o los animales terrestres. En el cuerpo humano lo son los aparatos respiratorio y digestivo, o el riñón. La formación de subsistemas también se escala en el espacio: matorrales de alta montaña o encinares son subsistemas que se anidan a distintas escalas.
 
-El problema no es meramente la sobrecarga de recursos. Es más profundo. Las herramientas institucionales, regulatorias y técnicas que funcionaron en un mundo de límites inexistentes comienzan a colapsar cuando enfrentamos un mundo de finito. 
+Hay una norma de funcionamiento que se observa en una gran variedad de sistemas complejos. Si hubiera que quedarse con una sola idea de este capítulo, sería esta. La norma afirma que los elementos de un subsistema se relacionan entre sí con más frecuencia e intensidad que con los elementos de otros subsistemas. Parece obvio: la relación cotidiana de una persona con su hijo es más intensa que la que tiene con los padres de sus alumnos. Sin embargo, es importante elevar esa obviedad a rango de principio y sacarla del ámbito de lo intuitivo, porque tiene implicaciones muy importantes en la gestión del territorio. Se trata de un principio general de organización, propuesto por Herbert Simon (1962) y observado en una gran variedad de sistemas complejos.
 
-Nos encontramos entre dos fuerzas irreconciliables:
+Esta norma se conoce como **ley de casi descomponibilidad**. Su definición es la siguiente: las interacciones a corto plazo dentro de cada subsistema son fuertes y frecuentes, mientras que las interacciones entre distintos subsistemas son débiles pero no nulas, y operan a escalas temporales más lentas. La clave está en que las relaciones entre subsistemas son débiles y escasas, pero existen. Y tienen que existir.
 
-1. **Nuestras sociedades**, cada vez más complejas, con miles de millones de interdependencias.
-2. **La biosfera**, un sistema con 3.500 millones de años de evolución, inimaginablemente complejo, del que dependemos completamente.
+Si rompemos las conexiones débiles entre subsistemas, por muy débiles que sean, el sistema deja de existir.
 
-Hemos adoptado una actitud de confrontación contra lo vivo. Pero no podemos ganar esa batalla. La biosfera lleva 3.500 millones de años operando; nosotros apenas 300 años a ritmo industrial. Y si la destruimos, nos destruimos a nosotros mismos.
+Un ejemplo a escala ecológica procede de la Amazonía. Allí se encuentran probablemente los bosques más productivos del planeta. Desde principios de los años noventa se sabe que una parte importante de los nutrientes que los alimentan procede del desierto del Sáhara. El régimen de vientos transporta cada año decenas de millones de toneladas de polvo (lo que en el sur de la península llamamos calima) desde el desierto hasta la Amazonía. El fósforo de ese polvo compensa en buena parte el que pierden sus suelos. Es una conexión muy poco frecuente entre dos subsistemas muy alejados, pero es vital para que uno de ellos se mantenga. Estas conexiones no son despreciables, sino fundamentales.
 
-La conclusión es inevitable: si seguimos viendo el mundo como un problema de ingeniería tradicional, no conseguiremos un espacio de existencia seguro para la Humanidad. Necesitamos  diseñar y utilizar herramientas diferentes. La tesis de esta conferencia es que parte de esas herramientas se encuentran en la comprensión del concepto de sistema complejo. 
+Como veremos, los humanos tendemos a romper estas conexiones cuando gestionamos el mundo, y eso explica en parte los problemas que tenemos.
 
----
+## 4. Del bosque al socioecosistema
 
-### 7. Introducción a los sistemas complejos
+Si nos quitamos por un momento las gafas de la complejidad y volvemos a mirar el bosque del principio, descubrimos que no era un bosque. Era un **socioecosistema**: un sistema complejo que combina un componente natural y un componente humano. La separación entre mundo natural y mundo humano no se sostiene. Llevamos al menos diez mil años integrándonos en eso que llamamos naturaleza. En consecuencia, no gestionamos ecosistemas, sino socioecosistemas.
 
-[**Ver Diapositiva 15: Concepto de sistema**]
+## 5. Los problemas perversos
 
-Comencemos con lo fundamental. Un sistema es un conjunto de elementos que interactúan entre sí con un propósito determinado. Nótese que este propósito no requiere intencionalidad consciente: las células de tu hígado tienen un propósito muy específico aunque carezcan de conciencia.
+Los problemas mencionados al principio, como los grandes incendios, no son, por tanto, problemas de gestión del medio natural, sino problemas de socioecosistemas. Este tipo de problemas se denomina **problemas perversos** o retorcidos, del término inglés *wicked*. El concepto procede de Rittel y Webber (1973), que describieron diez características de este tipo de problemas. Aquí destacaremos cuatro:
 
-Para caracterizar la complejidad de un sistema, propongo tres parámetros:
+- **Son difícilmente formulables.** No dependen solo de cuestiones físicas, como el funcionamiento de un barco, sino también de intereses, intenciones, necesidades, frustraciones, filias y fobias humanas, que son muy difíciles de modelizar.
+- **Son únicos.** Lo que ocurre en los bosques de la sierra de Guadarrama no es comparable a lo que ocurre en los de Sierra Morena. Tienen puntos en común, pero cada caso es único porque depende de personas, y las características de las personas son únicas.
+- **Cada decisión es irreversible.** No hay ensayo sin consecuencias: se ensaya sobre el propio territorio.
+- **Sus soluciones no son verdaderas o falsas.** No son correctas o incorrectas, sino mejores o peores según el contexto. No ocurre como con quien tiene frío y se abriga; la respuesta es siempre «depende», y depende de muchas cuestiones.
 
-##### **Diversidad de elementos**
-El número y variedad de componentes que integran el sistema. En un bosque, esto se refiere a la riqueza de especies (¿cuántas especies de árboles hay?) y a la equitatividad (¿cuántos individuos de cada especie?). Estos dos factores—riqueza y abundancia relativa—determinan conjuntamente la diversidad.
+El resultado es que los retos complejos a los que nos enfrentamos no se resuelven: se gestionan. Nuestra situación se parece a la de quien va tropezando durante mucho tiempo sin llegar a caerse. Así llevamos miles de años abordando estos problemas.
 
-##### **Diversidad de conexiones**
-Las formas en que los elementos interactúan. Un vaso de agua presenta solo algunos tipos de enlaces químicos; un bosque presenta miles: depredación, polinización, parasitismo, simbiosis, competencia por recursos, transformación de materia orgánica.
+## 6. Conocimiento tradicional y reformulación de la hipótesis
 
-##### **Diversidad de información y energía transmitida**
-El tipo y cantidad de materia, energía e información que fluye a través de las conexiones. Determina la "riqueza" de los procesos que ocurren en el sistema.
+Lo expuesto hasta aquí podría sugerir que gestionamos mal el territorio. Esa impresión forma parte de la dramatización propia de cualquier relato, pero no es cierta. En este epígrafe veremos que somos razonablemente buenos gestores, por qué nuestros métodos empiezan a fallar y cómo obliga eso a matizar la hipótesis inicial.
 
-Teniendo en cuenta lo anterior, podemos visualizar una progresión en complejidad:
+### 6.1. Somos buenos gestionando
 
-- Un vaso de agua es extraordinariamente simple: un único tipo de elemento, interacciones triviales, flujos mínimos.
-- Un huracán añade variabilidad espacial y temporal, dinámicas no lineales, mayor heterogeneidad en los procesos.
-- Un arrecife de cora es profundamente complejo: centenares de especies, miles de tipos de interacciones ecológicas, ciclos de energía y materia sofisticados.
+Llevamos siglos gestionando territorios como el de nuestro bosque habitado. Durante ese tiempo hemos combinado avances técnicos, conocimiento empírico y conocimiento local, y hay ejemplos excelentes de ello.
 
-Un fenómeno asombroso acompaña al aumento de complejidad: la aparición de propiedades emergentes—características del sistema que no existen en ninguno de sus componentes individuales.
+Uno es la gestión de los sistemas de irrigación en el Mediterráneo. En Sierra Nevada, por ejemplo, una red de acequias de miles de kilómetros traslada agua de un lugar a otro para los cultivos de los pueblos, pero también riega bosques. Estas acequias pueden ser instrumentos muy útiles para mitigar los efectos del cambio climático. Una acequia típica sale de un barranco y recorre la ladera casi a nivel.
 
-Tú mismo eres un ejemplo de esto. El amor, la ira, la compasión, la creatividad—ninguna de tus 86.000 millones de neuronas posee estos atributos. Emergen de su interacción coordinada. Es profundamente misterioso cómo sucede esta emergencia, pero es indiscutible que ocurre.
+Otro ejemplo es la **dehesa**, probablemente uno de los mejores inventos de uso multifuncional agrosilvopastoral que se han desarrollado. Permite extraer recursos y, al mismo tiempo, mantenerse. Tiene sus puntos débiles, pero ilustra que disponemos de muchos ejemplos de uso de los recursos con un nivel alto de sostenibilidad.
 
-A medida que aumenta la complejidad, emergen propiedades como:
+### 6.2. Por qué fallan ahora
 
-##### **Autoorganización**
-La capacidad del sistema de mantener su estructura y función con relativa independencia del entorno. Un bosque se autorrepara tras perturbaciones; el agua no.
+El problema es que, en las últimas décadas, tenemos la sensación de que estos métodos tradicionales ya no nos sirven tanto como antes. Lo vemos cada verano en la prensa con los incendios forestales, por ejemplo con los llamados incendios de sexta generación, tan grandes que no podemos apagarlos. Lo vemos también, aunque tenga menos eco mediático, en el decaimiento forestal: un bosque que parecía saludable se muere de repente, y aparecen miles de hectáreas con muchísimos árboles muertos. La pregunta es qué está fallando. ¿Nos fallan las soluciones? ¿Ha dejado de funcionar la ciencia?
 
-##### **No linealidad**
-Los sistemas complejos responden de manera desproporcionada a perturbaciones. Si aplicas presión creciente sobre un objeto isótropo, su deformación es predecible y lineal. Pero si comienzas a golpear a un amigo suavemente en el hombro una y otra vez, su respuesta no será lineal. Tras dos horas, en lugar de decirte "Curro, me molestas", probablemente te gritará o te golpeará. La respuesta es desproporcionada al estímulo. Este ejemplo un poco tonto es útil porque captura la esencia de la no linealidad: pequeños cambios constantes pueden generar cambios cualitativos abruptos.
+Lo que ha ocurrido es que han cambiado las variables de contexto. Destacaremos tres cambios:
 
-##### **Impredecibilidad**
-Las dinámicas emergen de tan abundantes conexiones e interacciones que resulta prácticamente imposible modelarlas completamente. No se trata de ignorancia en principio, sino de complejidad irreducible.
+- **El clima ha cambiado.** Al inicio de la Revolución Industrial no imaginamos (o no quisimos creer) que podíamos cambiar el clima. Ese cambio altera las reglas del juego. Las normas de uso de estos sistemas, construidas por ensayo y error durante siglos, ya no ofrecen garantías. La dehesa ya tenía fallos inherentes; si a ellos se añade el cambio climático, en muchos lugares corre el riesgo de colapsar.
+- **El sistema económico se ha globalizado.** Como se suele decir, el aleteo de una mariposa en un lugar puede generar un impacto a miles de kilómetros. **En términos concretos, puede ocurrir que a los chinos les dé por comer jamón: si mil millones de personas quieren comer jamón serrano, eso genera tensiones en nuestras dehesas.** Tampoco esto lo vimos venir, y tenemos que adaptarnos.
+- **Los métodos tradicionales son difícilmente transferibles.** Se basan en un conocimiento empírico, no causal, construido con la experiencia de quienes vivían en el territorio. Es decir, no están formulados de forma explícita ni contrastados sistemáticamente. Eso los hace muy valiosos, pero difíciles de reproducir en otros lugares.
 
-##### **Adaptabilidad y resiliencia**
-Los sistemas complejos pueden modificar su estructura en respuesta a perturbaciones sin perder su función. La resiliencia—la capacidad de recuperarse tras una perturbación—es significativamente mayor en sistemas complejos que en sistemas simples.
+### 6.3. Hipótesis reformulada
 
----
+Con estos elementos podemos matizar la hipótesis del epígrafe 2. No es que nos falte una mirada compleja. Ya teníamos una mirada compleja muy rica, pero basada en una experiencia lenta y local. Lo que necesitamos es una mirada compleja explícita: que nos permita aprender, que se pueda transferir a otros lugares y que sea contrastable.
 
-### 8. Viviendo en un mundo de complejidad: nuevas realidades
+## 7. Reglas para bailar con sistemas complejos: Meadows, Dörner y Ostrom
 
-[**Ver Diapositiva 16: Contexto contemporáneo de complejidad**]
+La buena noticia es que hay quien lleva muchos años pensando en estas cuestiones. Hay investigadores que estudian los sistemas de manera formal y rigurosa desde hace décadas y que nos ofrecen soluciones aplicables a la gestión de los socioecosistemas. Esas soluciones son reglas que nos ayudan a **bailar con sistemas complejos**. La metáfora es más ilustrativa que la de ir tropezando: los sistemas complejos no se controlan y sus problemas no se resuelven; bailamos con ellos. A continuación presentamos a tres autores cuyas reglas usaremos en el resto del capítulo.
 
-El mundo contemporáneo presenta una convergencia peligrosa: nuestras sociedades son cada vez más complejas, mientras que los sistemas biofísicos de los que dependemos también lo son. Esto implica que los problemas que enfrentamos heredan esa complejidad.
+Donella Meadows es una de las autoras que más hizo por sistematizar y divulgar las reglas de funcionamiento de los sistemas. Lo hizo desde la dinámica de sistemas, es decir, desde la parte formal y matemática del problema. Su trabajo la llevó a concluir que existen una serie de normas sistémicas, algunas de las cuales veremos más adelante. Su libro *Pensando en sistemas* es una buena introducción al tema.
 
-Consideremos ejemplos recientes:
+Dietrich Dörner es psicólogo. En los experimentos que recogió en *La lógica del fracaso* (1989), siguió cómo personas, algunas con experiencia directiva, gestionaban mundos simulados parecidos a los sistemas complejos que estamos estudiando: una región imaginaria de África o una pequeña ciudad alemana. Analizó los procesos mentales que llevaban a esas personas a tomar ciertas decisiones.
 
-- La pandemia de COVID-19 fue un evento de complejidad irreducible. Nadie pudo predecir completamente sus consecuencias.
-- El surgimiento de inteligencia artificial genera dinámicas emergentes que ni siquiera sus creadores pueden modelar completamente.
-- Los colapsos ecosistémicos (blanqueo de coral, incendios de megafauna) son fenómenos no lineales: cambios graduales en la temperatura o precipitación generan cambios abruptos en la estructura del ecosistema.
+Elinor Ostrom es probablemente la más conocida de los tres. Recibió el Premio Nobel de Economía en 2009, el primero concedido a una mujer. Se dedicó a buscar por todo el mundo casos en los que la forma de gestionar los sistemas tuviera en cuenta a los actores locales. Es decir, identificó modelos de gobernanza integrados en el territorio. Uno de los casos que estudió es el Tribunal de las Aguas de Valencia, un ejemplo mundial de gestión sostenible de un bien común escaso.
 
-Debemos asumir que hemos entrado en una nueva era:
+Las aportaciones de los tres autores son complementarias. Dörner explica cómo nace el comportamiento de la persona que decide. Meadows explica las consecuencias de esas decisiones en el sistema. Ostrom propone formas de gobernanza que integran lo anterior y evitan los problemas.
 
-1. Se acabó la exponencialidad ilimitada. Nos agrade o no, los límites físicos del planeta son irreversibles. Nuestra especie debe aprender a vivir dentro de ellos.
+## 8. Dos retos y la extracción de lecciones
 
-2. Vienen tiempos menos deterministas. La predicción de largo plazo es menos viable. Debemos desarrollar instituciones y estrategias adaptativas, no planes rígidos.
+En los epígrafes siguientes aplicaremos las ideas de estos tres autores a dos situaciones, a modo de viaje en el tiempo. Primero intentaremos adivinar qué habrían dicho ante un reto que abordaron los ingenieros de montes en España en la década de 1940: la restauración de la España de posguerra. Después proyectaremos esos aprendizajes sobre un reto que tenemos por delante: la aplicación del Reglamento Europeo de Restauración, que fija objetivos muy ambiciosos para restaurar el funcionamiento de los ecosistemas en Europa.
 
-3. Nuestro bienestar dependerá de nuestra capacidad de gestionar sistemas complejos. Esta es quizás la tarea más importante que enfrenta la civilización contemporánea.
+Este ejercicio podría parecer un juicio de «capitán a posteriori», pero no es esa la intención. Se trata de aplicar una técnica muy reconocida, la **extracción de lecciones**, que consiste en analizar qué pasó en el pasado, qué se hizo bien y qué se hizo mal, para afrontar mejor un reto futuro.
 
----
+## 9. Primer reto: la restauración de la España de posguerra
 
-### 9. El Marco Cynefin: tipología de problemas
+El primer reto nos sitúa en 1940. Describiremos el paisaje y el plan con el que se quiso restaurar, haremos balance de sus resultados y lo examinaremos con las gafas de la complejidad. Terminaremos con una constatación incómoda: buena parte de lo que nos enseñan Dörner, Meadows y Ostrom ya se intuía en aquella época.
 
-[**Ver Diapositiva 17: Marco Cynefin**]
+### 9.1. El paisaje de 1940 y el plan de repoblación
 
-El Marco Cynefin, desarrollado por Dave Snowden, proporciona una tipología crucial para entender diferentes tipos de problemas:
+En la década de 1940, muchos paisajes españoles tenían un aspecto muy degradado. Abundaban las laderas deforestadas y surcadas de cárcavas. Las fotografías aéreas antiguas muestran cárcavas de erosión, territorios deforestados y una intensidad de uso del suelo muy alta. Las causas que condujeron a esa situación son muchas y su análisis excede este capítulo; tomaremos 1940 como punto de partida.
 
-- **Problemas Simples**: Reglas claras, relación causa-efecto evidente. Ejemplo: jugar a las tres en raya. Estrategia: Evaluar → Categorizar → Responder. Aplicamos mejores prácticas bien conocidas.
+Los gobernantes de la época, en un régimen dictatorial surgido tras la Guerra Civil, se enfrentaron a lo que hoy llamaríamos un colapso sistémico y decidieron resolverlo con un plan de repoblación. En 1940 se aprobó el llamado Plan de Villanueva y Esteva, con estas características:
 
-- **Problemas Complicados**: Reglas bien definidas, pero la combinación de variables supera nuestra capacidad mental inmediata. Ejemplo: ajedrez. Estrategia: Evaluar → Analizar → Responder. Requerimos expertos y análisis profundo para identificar buenas prácticas.
+- **Superficie.** El objetivo era repoblar unos seis millones de hectáreas, una superficie algo menor que la de Andalucía (unos ocho millones y medio de hectáreas); aproximadamente, Andalucía sin una de sus provincias.
+- **Objetivos.** Solo dos: producir madera y proteger el suelo. Por ahí "sangraba la herida": faltaba madera y el suelo se perdía. España es un país muy montañoso, y cuando llueve sobre laderas sin cubierta vegetal el suelo se va.
+- **Decisión centralizada.** El Estado asumió el trabajo de forma omnímoda y obligó a firmar consorcios (convenios) con los ayuntamientos, propietarios de una parte importante de esos terrenos, para repoblarlos.
+- **Sin participación.** No se consultó a los actores locales; era un régimen autoritario.
+- **Indicadores débiles.** El indicador de éxito más importante era la superficie repoblada.
 
-- **Problemas Complejos**: No hay reglas predeterminadas. Las propiedades emergentes del sistema no son modelables completamente. Ejemplo: jugar al póker o al Mus. Estrategia: Probar → Evaluar → Responder Debemos desarrollar estrategias emergentes, no aplicar fórmulas preexistentes.
+Se trata de un documento extenso y con mucha historia detrás, que esta síntesis simplifica. El plan se puso en marcha y su ejecución se prolongó hasta la década de 1970. El resultado es conocido: una parte importante del territorio, sobre todo la media montaña, se cubrió de pinares de repoblación.
 
-- **Problemas Caóticos**: No hay causalidad discernible. Estrategia: Actuar → Evaluar → Responder. Es necesario actuar rápidamente para estabilizar la situación antes de poder pensar en ella.
+> **Pregunta del aula.** ¿Qué nos llevó a la situación de 1940?
+>
+> **Respuesta.** La pregunta no tiene un final claro, porque cada situación parte de otra anterior. Los sistemas evolucionan casi siempre en ciclos de crecimiento, colapso, regeneración y nuevo crecimiento. La situación de 1940 fue el colapso de otro sistema. En él confluyeron un uso insostenible y continuado del territorio, porque la población necesitaba madera y la extraía, y un intenso cambio en la propiedad. Las desamortizaciones vendieron muchas tierras públicas y desarticularon los mecanismos locales que gestionaban el territorio con lógica. Al romperse esos lazos locales dejó de funcionar la regulación por reputación (ver 9.5): el monte se vendió y dejó de ser de nadie. Se entró así en una dinámica perversa que condujo al colapso. El análisis puede llevarse más atrás, hasta el Imperio español y la necesidad de dinero del Estado, que le obligó a vender montes a particulares. Otro asistente añadió que muchas zonas arboladas se abrieron para el ganado, porque era más rentable: la lana de oveja merina llegó a cotizar en la Bolsa de Ámsterdam en el siglo XVII. También pesaron el carboneo y, durante el siglo XVIII, la construcción de barcos para la Armada. En síntesis, la Mesta, la ganadería y el carboneo fueron los grandes motores de la deforestación, hasta que la llegada de otros combustibles y la pérdida de valor de la lana los relegaron.
 
-La crisis planetaria es un problema complejo.Por tanto, resolverlo requiere estrategias emergentes, no solo la aplicación de buenas prácticas preexistentes.
+### 9.2. Balance
 
----
+Los pinares de repoblación tienen aspectos positivos. El plan cortó la "hemorragia" de suelo: la erosión se detuvo en una parte importante del territorio. En algunas zonas se produjo madera. Es decir, se satisficieron los dos objetivos. Además, la superficie forestal aumentó considerablemente; España es hoy uno de los países con más superficie forestal de Europa, lo que resulta paradójico en un país que se tiene por árido.
 
-### 10. Donella Meadows: el cambio de perspectiva
+La repoblación tuvo también efectos negativos, que son los que nos interesan aquí:
 
-[**Ver Diapositiva 18: Donella Meadows**]
+- **Falta de continuidad.** La idea original era que los pinares fueran una etapa intermedia que facilitara la entrada de especies "más nobles" (en la terminología forestal), como la encina o el matorral más alto. Cuando cambió el régimen político no se continuó el plan y no se realizaron los tratamientos necesarios.
+- **Vulnerabilidad.** Muchos pinares densos y sin tratamientos se convirtieron en sistemas muy vulnerables a plagas, incendios y otras perturbaciones externas.
+- **Pocos servicios.** En esos pinares densos, sin tratamientos y casi siempre de una sola especie, los servicios se reducen a unos pocos: madera, piñas, algunas setas, protección del suelo y, en parte, regulación hídrica y almacenamiento de carbono. Hacen cosas importantes, pero pocas. Como vimos en el epígrafe 3, los sistemas naturales hacen un poco de todo, y en eso consiste su sostenibilidad.
+- **Desapego social.** Las repoblaciones provocaron un desapego de los habitantes de los pueblos hacia su territorio. Al no participar en la restauración, se dedicaron a otras cosas y dejaron de sentirse parte del territorio, ellos y sus hijos.
 
-Aquí es donde entra la figura transformadora de Donella Meadows (1941-2001), ingeniera en sistemas del Instituto de Tecnología de Massachusetts (MIT) y pionera de la dinámica de sistemas.
+### 9.3. Maximizar pocos objetivos: hipertrofias, retardos y efectos de segundo orden
 
-Durante décadas, Meadows se empeñó en un proyecto ambicioso: construir modelos matemáticos que simularan el comportamiento de las sociedades humanas y su interacción con los sistemas biológicos que las sustentan. Su enfoque era clásicamente ingenieril: comprender cada elemento del sistema y, mediante intervenciones precisas (plantar un bosque, construir una presa, modificar una política), lograr que el sistema evolucionara hacia la sostenibilidad.
+¿Qué dirían nuestros tres expertos de este proceso? El ejercicio tiene trampa: vivieron décadas después, y quienes diseñaron el plan no pudieron leer sus libros. No se les puede reprochar nada, pero sí podemos mirar hoy lo que ocurrió con las gafas de la complejidad.
 
-Tras décadas de trabajo, Meadows reconoció algo fundamental: No encontró una forma determinista de controlar u optimizar estos sistemas mediante ingeniería convencional. Pero en lugar de abandonar, transformó su conclusión en sabiduría:
+Dörner y Meadows cuestionarían que poner el foco en maximizar pocos objetivos sea una buena idea. Hacerlo genera hipertrofias en unas partes del sistema y atrofias en otras. Esto no es malo *per se*, ni merece una crítica moral. El problema son sus derivadas de segundo orden, que no se ven hasta que pasa mucho tiempo.
 
-> *"No podemos controlar los sistemas ni descifrarlos completamente, pero podemos bailar con ellos."*
+Los sistemas complejos están formados por relaciones intrincadas que generan muchos **retardos**: el tiempo que transcurre entre un estímulo y sus consecuencias es muy largo. En un sistema formado por organismos longevos, como un bosque, esos retardos duran décadas. Si llenamos el territorio de pinos, percibimos los efectos negativos de segundo orden décadas después, cuando el margen de maniobra es muy escaso. En este caso, esas consecuencias son las plagas, los incendios, el riesgo de decaimiento y el abandono rural. Por eso, de repente, se mueren mil hectáreas de un bosque que parecía estar bien.
 
-Esta metáfora del baile es profunda. No significa abandonar la agencia humana o la capacidad de incidir en el mundo. Significa reconocer que los sistemas complejos poseen sus propias dinámicas, su propio "ritmo", y que trabajar efectivamente con ellos requiere armonía, no dominio.
+Una frase sencilla resume este comportamiento: los sistemas colapsan primero poco a poco y después de golpe. Los efectos secundarios deletéreos se acumulan de forma invisible hasta que el sistema cae. Esto es lo que ocurre, en buena medida, cuando hipertrofiamos una sola parte del sistema. Si no se hubiera hecho así, las perturbaciones externas se habrían distribuido por la red de conexiones del sistema.
 
-Meadows añadía:
+### 9.4. Exceso de control central y decisión balística
 
-> *"Vivir exitosamente en un mundo de sistemas requiere más de nosotros que nuestra habilidad de calcular. Requiere nuestra humanidad completa: nuestra racionalidad, nuestra intuición, nuestra compasión, nuestra visión y nuestra moralidad."*
+Meadows diría que la forma en que se tomó la decisión incurre en un modo de fallo llamado **exceso de control central**: alguien situado en un subsistema lejano ejerce mucho poder sobre lo local. Esto transgrede la ley de casi descomponibilidad (epígrafe 3.5), según la cual las relaciones lejanas deben existir, pero ser poco frecuentes y poco intensas. En el caso de las repoblaciones, el Estado decidía desde lejos dónde plantar, cuándo, qué especie y cómo gestionar lo plantado.
 
-Quizás esta es una posible brújula para la ingeniería regenerativa.
+Una decisión tomada así puede describirse como lo que Dörner llamó **decisión balística**: es como disparar una bala sin ver dónde cae ni qué consecuencias tiene sobre lo local. Dörner usa el término para quien decide sin hacer seguimiento de los efectos de su decisión. Mi interpretación es que la distancia favorece ese comportamiento: no se trata de que el Estado se desentendiera del proceso, sino de que el simple hecho de estar lejos dificulta entender lo que ocurre en el territorio. Buena parte de los errores que cometemos se deben a lo que Meadows llama exceso de control central, uno de los modos de fallo más comunes de los sistemas complejos. Podemos imaginar al Estado, alejado del bosque, disparando una flecha al centro del pinar, mientras las consecuencias recaen sobre el pueblo.
 
----
+Existe un modo de fallo inverso, la **suboptimización**: un elemento del sistema "cree" que su objetivo es el objetivo de todo el sistema. El cáncer es un ejemplo. Cuando una célula cancerosa "se equivoca" y actúa como si el objetivo del organismo fuera perpetuar su propio linaje celular, destruye el sistema.
 
-### 11. Los principios de la complejidad aplicados a un caso concreto: una montaña del sur de España
+### 9.5. La alternativa de Ostrom: gobierno policéntrico
 
-[**Ver Diapositiva 19: Cómo hemos gestionado el mundo sin una visión sistémica**]
+Ostrom no nos reprendería, sino que propondría mejoras: una forma de gobernanza que minimizara los errores anteriores. En concreto, el **gobierno policéntrico**, un concepto que propusieron Vincent Ostrom, Tiebout y Warren (1961) y que Elinor Ostrom desarrolló después. En él sigue existiendo una entidad lejana y externa, en este caso el Estado, que aporta varias cosas:
 
-Veamos cómo estas ideas se aplican a un caso concreto. Consideremos una montaña del sur de la península ibérica que ha sido objeto de tres intervenciones que han tenido una repercusión importante en la estructura y funcionamiento de los socioecosistemas:
+- Una visión de escala: una mirada desde arriba que tiene en cuenta las jerarquías espaciales. Quien está en el monte con su ganado no tiene esa visión; el Estado, con sus técnicos y su conocimiento, sí.
+- Recursos económicos, porque es quien recauda y tiene capacidad de gestionarlos.
+- Conexión con la ciencia y la tecnología, a través de entidades como las universidades.
 
-#### **Intervención 1: Reforestación (1960s)**
-- Problema identificado:Erosión masiva, pérdida de suelo.
-- Solución aplicada:Plantación de pinar denso de una única especie.
-- Resultado a corto plazo: Éxito operativo. Se frenó visiblemente la erosión.
+El Estado puede incluso ejecutar las actuaciones, pero cuenta sobre todo con la comunidad local. Esta aporta reglas de convivencia y de gestión del territorio que permiten decidir cómo y dónde se actúa (la microgestión), y una vigilancia basada en la reputación.
 
-#### **Intervención 2: Creación de una estación de esquí (1970s-1980s)**
-- Problema identificado: Depresión económica, necesidad de generación de empleo.
-- Solución aplicada: Construcción de estación de esquí de gran escala, infraestructuras hoteleras, núcleo urbano satélite.
-- Resultado a corto plazo: Reactivación económica aparente, empleo inmediato.
+Un ejemplo aclara este último punto. ¿Qué se hacía con los pinares recién plantados? En la época se prohibían todos los usos y se vigilaba intensamente. Quien incumplía la prohibición acababa en el cuartelillo de la Guardia Civil, y estar en un cuartelillo en los años cuarenta era un deporte de altísimo riesgo. Si la vigilancia la ejercen los propios habitantes del territorio, esas medidas punitivas dejan de ser necesarias, porque actúa la reputación. Si un vecino se mete donde no debe, su reputación en el pueblo baja, y eso basta para desincentivar la conducta. Se produce así un cambio en la jerarquía de control. La vigilancia por los propios usuarios está entre los principios de diseño que Ostrom (1990) identificó en las instituciones que gestionan con éxito los bienes comunes.
 
-#### **Intervención 3: Protección ambiental (1980s)**
+### 9.6. Lo que ya se sabía
 
-- Problema identificado: Valor ecológico del territorio, especies endémicas, ecosistemas amenazados.
-- Solución aplicada: Declaración como Parque Natural y Parque Nacional, prohibición de usos extractivos.
-- Resultado a corto plazo: Preservación de especies y hábitats.
+Lo más llamativo de esta historia es que buena parte de lo que nos habrían enseñado estos tres autores ya se intuía. Los fundadores de la ingeniería forestal española intuían mucho de lo expuesto, pero no se les escuchó. El plan aplicado en 1940 no fue el que se gestó en la Escuela de Montes. Un año antes, en 1939, Luis Ceballos y Joaquín Ximénez de Embún habían redactado un plan mucho más integrador y sistémico, que no se llevó a cabo.
 
-[**Ver Diapositiva 20: ¿Qué diría Donella Meadows sobre estas actuaciones**]
+Estos dos ingenieros no conocían a Ostrom ni a los demás autores citados. Sin embargo, su conocimiento experto les había dado una visión sistémica inconsciente: sin saber que hablaban de sistemas, formulaban directrices sistémicas. Por ejemplo, criticaban, por decirlo con nuestras palabras, la obsesión por repoblar mucho, como fuera y donde fuera, es decir, por poner el foco en un solo objetivo. Y abogaban por "una organización sindical de la propiedad", una intuición afín al gobierno policéntrico que Ostrom desarrollaría décadas después, aunque en 1939 el adjetivo «sindical» remitía al modelo corporativo del nuevo régimen, muy distinto de lo que ella propuso.
 
-Hay tres aprendizajes generales que podemos aplicar a esta zona sobre sistemas complejos:
+Es decir, ese conocimiento ya existía de alguna manera, pero sin forma ni estructura: no estaba sistematizado. Lo que necesitamos es precisamente esa sistematización, para aplicarla igual que aplicamos ecuaciones diferenciales en un cálculo estructural.
 
-#### **1. No intentes controlar un sistema incidiendo en cuestiones muy específicas del mismo**
+## 10. Segundo reto: el Reglamento Europeo de Restauración
 
-Si ponemos el foco solo en cuestiones específicas (ej. erosión, depresión económica o protección de la biodiversidad), estamos olvidando las dinámicas internas de los sistemas que están condicionadas por sus interconexiones. Incidir en cuestiones específicas implica enfocarse en una o en pocas de esas interconexiones. Y eso tiene, al menos, las siguientes consecuencias:
-- Las intervenciones quirúrgicas tienen un efecto limitado en el tiempo y el espacio; se diluyen en las dinámicas internas del sistema.
-- Intervenir en un parámetro genera consecuencias impredecibles en otros parámetros del sistema. Estas intervenciones tienen consecuencias de segundo orden.
+Tenemos por delante otro reto: el Reglamento Europeo de Restauración. En 2024, la Unión Europea aprobó, no sin resistencias, el Reglamento (UE) 2024/1991, en vigor desde el 18 de agosto de ese año. Obliga a los Estados miembros a aplicar medidas de restauración en al menos el 20 % de la superficie terrestre y marina de la Unión para 2030, y en todos los ecosistemas que lo necesiten para 2050. Por su importancia en las políticas del territorio, es comparable a la Red Natura 2000 y a la Directiva Hábitats. Es, por tanto, una nueva oportunidad para aplicar las lecciones anteriores. Supongamos que nos encontramos con un territorio parecido al que hallaron nuestros predecesores en los años cuarenta y veamos cómo podríamos hacerlo para que saliera mejor.
 
-En este sentido, las actuaciones anteriores tienen las siguientes consecuencias no previstas: 
-+ **Repoblación forestal mal gestionada**:
-  + Riesgo de incendio (los pinos son altamente combustibles)
-  + Proliferación de plagas (monoespecificidad genera explosiones poblacionales de fitófagos)
-  + Alteración del ciclo hidrológico (los bosques densos capturan más agua)
-  + Dificultad de otros usos del territorio
+En primer lugar, en vez de poner el foco en una sola cosa, lo pondríamos en varias, y haríamos muchas cosas medianamente bien. En el fondo, el objetivo no es ser el mejor, sino no morirse. Los sistemas complejos son excelentes no muriéndose; no lo son siendo los mejores en una sola cosa. De eso tenemos que aprender. Si representamos cada objetivo con un dial, todos quedarían a un nivel medio, frente a la situación de 1940, con un dial al máximo y el resto a cero.
 
-+ **Estación de esquí**:
-  + Hiperdependencia de condiciones climáticas (nevadas regulares)
-  + Hiperdependencia de decisiones de visitantes lejanos
-  + Necesidad de inversiones constantes en infraestructura
-  + Expulsión de otros usos tradicionales (ganadería, agricultura)
-  + Creación de bolsas de desempleo cuando el turismo fluctúa
+En segundo lugar, si consiguiéramos instaurar el gobierno policéntrico propuesto por Ostrom, la situación mejoraría. Eso se traduciría en un conjunto de actuaciones sobre el territorio. Las siguientes son ejemplos ilustrativos:
 
-+ **Protección ambiental sin contar con los habitantes**:
-  + Aumento de presión turística en lugares y circunstancias concretas.
-  + Prohibición de caza → superpoblación de ungulados → sobrepastoreo → degradación de vegetación. 
-  + Prohibición de otras actividades tradicionales → desaparición de saberes y economías locales. 
-  + Gestión remota sin participación local → desempoderamiento. 
+- Algunas repoblaciones mantenidas por el ayuntamiento. No se repoblaría todo el territorio, porque es muy caro y complejo.
+- Otras repoblaciones promovidas por empresas privadas que quieren compensar emisiones.
+- Esas repoblaciones actuarían como núcleos de dispersión de semillas que contribuirían a restaurar el resto del territorio.
+- Aprovechamientos apícolas, que no tienen impacto negativo y favorecen la regeneración de la vegetación.
+- Ganadería con carga ajustada en ciertas zonas, sin agravar la erosión.
+- Cazadores que, al no poder cazar en un terreno degradado, se encargan de sembrar pasto para los conejos o de repoblar con conejos.
+- Escolares que hacen el seguimiento de las repoblaciones y ponen en marcha la gestión adaptativa.
 
-#### **2. No hipertrofies un elemento del sistema a costa de otros**
+La **gestión adaptativa** consiste en observar los resultados del trabajo y, en función de ellos, modificar los objetivos y cambiar las actuaciones del año siguiente. Es algo que no tuvieron en cuenta quienes aplicaron el plan de 1940. Con un poco de suerte, el resultado sería un sistema parecido al bosque habitado e idealizado del que partimos. Ese territorio reuniría las repoblaciones, las colmenas, el rebaño, el cazador y un grupo de escolares.
 
-Los sistemas disipan energía del Sol. Si dedicamos la mayor parte del territorio a una sola función (esquí, plantación forestal, protección estricta), estamos optando por la hiperfuncionalidad en una dirección y la atrofia en otras. De alguna forma estamos diciéndole al sistema que debe de procesar toda la energía solar que le llega a través de un único tipo de elemento.
+## 11. Conclusión: saber es mirar el sistema entero
 
-Esto es disfuncional. Genera fragilidad. Si todos tus huevos están en la cesta del esquí, ¿qué ocurre cuando el clima cambia? Si toda la economía local depende de la nieve, el colapso es difícilmente evitable.
+Volvemos así al lema de la Escuela de Montes: «Saber es hacer». A la luz de lo expuesto, cabe añadir que hoy saber es mirar el sistema en su conjunto.
 
-#### **3. No dependas de fuentes de regulación lejanas**
-
-Los sistemas funcionan bien cuando sus mecanismos reguladores son locales. Cuando delegas la gobernanza a entidades jerárquicamente superiores o lejanos en el espacio, se anulan los mecanismos de autorregulación local.
-
-En el territorio montañoso de nuestro ejemplo:
-
-+ El bosque es gestionado desde administraciones públicas muy distantes.
-+ No hay leñadores locales, no hay recolectores, no hay vida económica vinculada al bosque.
-+ La estación de esquí depende en buena medida de decisiones de turistas que viven lejos.
-+ Aunque el espacio protegido está siendo gestionado por la administración regional, no se tienen en cuenta siempre las necesidades de los actores locales.
-
-Resultado: desempoderamiento de los actores locales, anulación de los mecanismos internos de regulación, fragilidad sistémica.
-
-
-
-En definitiva, el territorio ha sido transformado por tres intervenciones que perseguían objetivos sectoriales: frenar erosión, activar economía, proteger la biodiversidad. Cada una fue técnicamente exitosa en su horizonte inmediato. Pero sus combinación ha generado un sistema hipertrofiado en algunas funciones y atrofiado en otras.
-
-Hay enormes bosques de pino que nadie usa. Hay una estación de esquí cada vez más dependiente de tecnologías de fabricación de nieve. Hay un territorio protegido vaciado de actores locales. El resultado es unsistema frágil, inequitativo y que requiere mucha energía externa para sostenerse.
-
----
-
-
-### 12. Hacia la regeneración: un enfoque sistémico alternativo
-
-[**Ver Diapositiva 20: Propuesta regenerativa**]
-
-¿Cómo podría ser reimaginado este territorio desde una óptica de ingeniería regenerativa?
-
-#### **Principio 1: Busca propósitos sistémicos, no parámetros específicos**
-
-En lugar de "frenar erosión", "activar economía" o "proteger flora", adopta un propósito integrador:
-
-> **Maximizar la resiliencia, la sostenibilidad y el bienestar de todos los actores del sistema.**
-
-Este propósito suena ambicioso, quizás ingenuo. Pero es cualitativamente superior porque:
-
-- Reconoce que el territorio es un sistema donde todos los elementos importan.
-- Busca no la optimización de partes, sino el equilibrio del todo.
-- Permite que emergencias locales generen estrategias adaptativas.
-
-#### **Principio 2: Diversifica funciones; maximiza beneficios para todos**
-
-En lugar de zonas monofuncionales:
-
-- **Reduce la plantación de pino** a parches manejados. Introduce **heterogeneidad forestal**: mezcla de especies nativas, bosques abiertos, matorrales, pastizales.
-- **Redimensiona la estación de esquí** a escala compatible con la viabilidad climática futura. Es irracional invertir en infraestructura masiva que probablemente dejará de ser funcional en unos cuantos años.
-- **Redefine el espacio protegido**: en lugar de prohibición total, establece **core areas** (reservas intangibles) donde se protege lo más frágil, rodeadas de **zonas periféricas** donde se permiten usos compatibles.
-
-#### **Principio 3: Reactiva la gobernanza local**
-
-Incorpora a los actores locales en la gestión del territorio:
-
-- **Ganadería extensiva** que mantenga los pastizales y genere ingresos locales.
-- **Silvicultura local**: leñadores, recolectores de productos forestales (setas, piñones, resinas).
-- **Turismo diversificado**: senderismo en verano, esquí en invierno, eventos culturales durante todo el año.
-- **Apicultura** y otras actividades agrarias de bajo impacto.
-- **Generación de energía local**: pequeña central hidroeléctrica, energía renovable local.
-- **Caza sostenible** gestionada localmente, que mantiene el equilibrio poblacional de ungulados.
-
-La gobernanza debe pasar a manos de los actores locales. Esto significa:
-
-- Decisiones tomadas en el territorio, no en capitales autonómicas o nacionales.
-- Sistemas de información y monitoreo que involucren a la población local.
-- Distribución de beneficios que incentive la participación.
-
----
-
-### 13. El cambio de paradigma
-
-Lo que estas jornadas sobre liderazgo regenerativo proponen es fundamentalmente un **cambio de paradigma**.
-
-No se trata de aprender una nueva técnica de ingeniería. Se trata de transformar la mentalidad desde la que surge tu práctica profesional.
-
-Donella Meadows identificó una jerarquía de "puntos de apalancamiento" para intervenir en sistemas:
-
-- Los menos efectivos: cambiar parámetros específicos
-- Más efectivos: cambiar estructuras (retroalimentación, flujos de información)
-- Los más efectivos: **cambiar el paradigma mismo desde el que emerge el sistema**
-
-Un paradigma es el conjunto de suposiciones fundamentales sobre cómo funciona el mundo. Nuestro paradigma ingenieril tradicional asume:
-
-- El mundo es fundamentalmente comprensible y controlable
-- La naturaleza es principalmente un recurso para ser explotado
-- El crecimiento económico ilimitado es deseable y posible
-- Los problemas complejos pueden resolverse mediante análisis y división en partes
-
-El paradigma regenerativo asume:
-
-- El mundo contiene complejidad irreducible que no puede ser completamente modelada
-- Somos parte de la biosfera, no separados o superiores a ella
-- El bienestar humano depende del bienestar del sistema integral
-- Los problemas complejos requieren estrategias emergentes desarrolladas localmente
-
-Esta transformación es tanto intelectual como moral. Requiere que movilices no solo tu capacidad de cálculo (que sin duda es formidable), sino tu humanidad completa: tu intuición, tu compasión, tu visión de qué mundo es posible, tu sentido moral de qué es justo.
-
----
-
-### 14. Conclusión: bailar con la complejidad
-
-La ingeniería regenerativa no es un conjunto de técnicas que puedas aprender en un libro. Es una forma de estar en el mundo, una forma de relacionarse con la complejidad, una manera de reconocer que somos parte de un baile planetario que lleva 3.500 millones de años ocurriendo.
-
-Tu tarea como ingeniero—y como ser humano—no es dominar ese baile. Es aprender a bailar con él, en armonía con sus ritmos, sus restricciones, sus capacidades de regeneración.
-
-Si somos capaces de incorporar esta visión sistémica en vuestro trabajo cotidiano como futuros ingenieros, estaremos haciendo una ingeniería que no solo crea "el mundo que nunca existió", sino que permite que el mundo que ya existe siga siendo vibrante, resiliente y capaz de sustentar la vida en toda su diversidad.
+> **Pregunta del aula.** ¿Qué de lo expuesto para el ámbito forestal es trasladable al resto de la ingeniería?
+>
+> **Respuesta.** Antes que los elementos comunes hay que señalar uno diferencial. Buena parte de las ingenierías se ocupan de infraestructuras creadas por humanos, que tienen un nivel de complejidad más manejable precisamente porque las construimos nosotros: una autovía es menos compleja, en este sentido, que un bosque. Por eso la mirada compleja aporta menos a la construcción de la infraestructura en sí, un aspecto técnicamente bien resuelto, con matices. En cambio, aporta mucho a la integración de la infraestructura en el tejido socioeconómico del territorio, en el dominio del tiempo y del espacio. Los proyectos de adaptación al cambio climático con visión socioeconómica son un buen ejemplo. Como el contexto climático está cambiando, adaptar las infraestructuras a un clima futuro distinto implica un nivel de complejidad y de incertidumbre muy alto.
 
 
 
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/Conf_ingenieria_regenerativa_UPM/archive/refs/tags/2025-2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
-
-****
-Haz click [aquí](https://github.com/aprendiendo-cosas/Conf_ingenieria_regenerativa_UPM/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
+[Aquí](https://github.com/aprendiendo-cosas/Conf_complejidad_montes_UPM/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ****
  <p xmlns:cc="http://creativecommons.org/ns#" >El contenido de este repositorio se puede utilizar bajo la siguiente licencia:  <a  href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"  target="_blank" rel="license noopener noreferrer"  style="display:inline-block;">CC BY-NC-SA 4.0<img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"  alt=""></a></p> 
@@ -396,41 +288,3 @@ Haz click [aquí](https://github.com/aprendiendo-cosas/Conf_ingenieria_regenerat
 
 ---
 
-
-
-
-
-
-
-### Estaré encantado de leer y de tener en cuenta tus comentarios sobre esta conferencia
-
-
-
-<style>
-#cusdis_thread {
-  max-width: 100%;
-  margin: 0 auto;
-}
-</style>
-
-<div id="cusdis_thread"
-     data-host="https://cusdis.com"
-     data-app-id="fcdc1c79-b0bd-4fde-b3ed-874d7f166442"
-     data-page-id="Conf_ingenieria_regenerativa_sistemas_complejos"
-     data-page-url="https://aprendiendo-cosas.github.io/Conf_ingenieria_regenerativa_UPM/Conf_ingenieria_regenerativa_sistemas_complejos.html"
-     data-page-title="Conf_ingenieria_regenerativa_sistemas_complejos">
-</div>
-<script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
-
-<script>
-window.addEventListener('load', function () {
-    setTimeout(() => {
-        // Busca el iframe generado por Cusdis dentro del div con id "cusdis_thread"
-        let iframe = document.querySelector("#cusdis_thread iframe");
-        if (iframe && iframe.contentWindow && iframe.contentWindow.document && iframe.contentWindow.document.body) {
-            let scrollHeight = iframe.contentWindow.document.body.scrollHeight;
-            iframe.style.height = scrollHeight + "px";
-        }
-    }, 3000);
-});
-</script>
